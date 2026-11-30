@@ -1,6 +1,4 @@
-checking users and groups 
-set root password 
-addnew users and groups 
-connect groups to users 
-visudo give some permission to sudo (for security) 
-delete users and groups
+Log analysis:-its activation and performance,files of logs .
+Commands of log :- journctl -t,-u,etc.
+ip a command :- lo(localhost),ethernet(network)
+SSH port for remotely access by window to linux.
